@@ -1,0 +1,8 @@
+*.asi
+*.zip
+*.log
+*.bin
+*.pkl
+backup*/
+AlWardrobe/
+unduh/
